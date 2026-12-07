@@ -1,7 +1,24 @@
 {
   "cluster": "devnet",
-  "status": "awaiting_devnet_faucet",
+  "status": "devnet_verified",
   "authorityPubkey": "CKzUKGxVuKStbF298Au4ZdZujNXdsWCXKVHqhWhpVcNH",
   "escrowVaultPubkey": "6vUkWBcoPsyMrmmrthsTyqyixuzsBHXr7oZxATTxtUUt",
-  "proofs": []
+  "proofs": [
+    {
+      "label": "Atomic BTC-PERP Delta-Hedged pm-AMM Order #1",
+      "signature": "31CVovBoASuinocLyTDwqX4d9HxjfkocpxZGZFBKPqBsGCLyNAftRDTn4uEhbwUqsPP72MhWHvgEQDK29WrRVokJ",
+      "slot": 530380908,
+      "market": "Will Satoshi move any Bitcoin in 2026?",
+      "hedgeSummary": "YES $1000 pm-AMM + SHORT BTC-PERP @ $48197.10",
+      "memoSha256": "21a8fbfc464173e382cbf61476e110c377d48874406055d4b33c9d32e6b286fd"
+    },
+    {
+      "label": "Atomic SOL-PERP Delta-Hedged pm-AMM Order #2",
+      "signature": "5WpkFcoRRSEzq2tJSdfQa9mi77CiAkeWbb7KBFigPiBUBXgmcYSw7XpnFaN4bGyP2eafqAEqUnXokDUU81eMgUB7",
+      "slot": 530380916,
+      "market": "Will there be no change in Fed interest rates after the December",
+      "hedgeSummary": "YES $1000 pm-AMM + SHORT SOL-PERP @ $61.97",
+      "memoSha256": "125d7f98f823a0c9657c6d89b1bbcb7d9aea24ab673bb5a3afc09683092d3874"
+    }
+  ]
 }
