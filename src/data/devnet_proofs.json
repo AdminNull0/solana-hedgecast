@@ -1,0 +1,7 @@
+{
+  "cluster": "devnet",
+  "status": "awaiting_devnet_faucet",
+  "authorityPubkey": "CKzUKGxVuKStbF298Au4ZdZujNXdsWCXKVHqhWhpVcNH",
+  "escrowVaultPubkey": "6vUkWBcoPsyMrmmrthsTyqyixuzsBHXr7oZxATTxtUUt",
+  "proofs": []
+}

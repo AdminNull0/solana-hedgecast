@@ -1,0 +1,19 @@
+name = "hedgecast"
+main = "worker/index.ts"
+compatibility_date = "2025-02-01"
+workers_dev = true
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = true
+
+[vars]
+SOLANA_CLUSTER = "devnet"
+SOLANA_RPC_URL = "https://solana-devnet.api.onfinality.io/public"
+PUBLIC_APP_URL = "https://hedgecast.admin-null0.workers.dev"
+
+[[services]]
+binding = "NULL_AI_GATEWAY"
+service = "null-ai-gateway"

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="HedgeCast favicon">
+  <title>HedgeCast</title>
+  <style>
+    .bg { fill: #0F111A; }
+    .curve { stroke: #7C5CFF; }
+    .vec { stroke: #26D9A5; }
+    .node { fill: #F2F4FA; }
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #F5F6FA; }
+      .curve { stroke: #5E3DF5; }
+      .vec { stroke: #0D9D75; }
+      .node { fill: #121420; }
+    }
+  </style>
+  <rect class="bg" x="4" y="4" width="56" height="56" rx="12" />
+  <path class="curve" d="M13 43c6 0 10-20 19-20s13 20 19 20" fill="none" stroke-width="4.2" stroke-linecap="round" />
+  <line class="vec" x1="16" y1="44" x2="48" y2="20" stroke-width="3.5" stroke-linecap="round" />
+  <circle class="node" cx="32" cy="32" r="4" />
+</svg>
